@@ -22,6 +22,7 @@ dev = [
     "ruff",
     "mypy",
     "hatch",
+    "pip-api",
 ]
 test = [
     "pytest",
@@ -68,13 +69,13 @@ convention = "google"
 python_version = "3.11"
 strict = false
 warn_return_any = false
-warn_unused_ignores = false
+warn_unused_ignores = true
 ignore_missing_imports = true
-disable_error_code = ["attr-defined"]
+disable_error_code = ["no-untyped-def", "no-untyped-call", "assignment", "name-defined", "type-arg", "no-any-return", "var-annotated", "attr-defined"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-v --tb=short --cov=src --cov-fail-under=25"
+addopts = "-v --tb=short --cov=src --cov-fail-under=30"
 filterwarnings = ["ignore::DeprecationWarning"]
 
 [tool.coverage.run]

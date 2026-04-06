@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mcp-smbmap": {
+      "command": "mcp-smbmap",
+      "env": {}
+    }
+  }
+}
