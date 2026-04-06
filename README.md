@@ -57,4 +57,4 @@ mypy src/
 
 ## MCP Name
 
-mcp-name: "io.github.daedalus/mcp-smbmap"
+mcp-name: io.github.daedalus/mcp-smbmap
